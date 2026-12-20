@@ -22,7 +22,7 @@ SQLAlchemy>=2.0.0
 filelock
 av>=17.1.0
 comfy-aimdo==0.6.2
-comfy-kitchen==0.2.44
+git+https://github.com/b11015006/comfy-kitchen@3a023cee52d13f6c2d221ffdeab73cde8f94c145
 requests
 simpleeval>=1.0.0
 blake3
